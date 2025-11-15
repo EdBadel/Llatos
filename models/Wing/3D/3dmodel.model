@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<model xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" unit="meter" xml:lang="en-US" xmlns:m="http://schemas.microsoft.com/3dmanufacturing/material/2015/02" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06" xmlns:b="http://schemas.microsoft.com/3dmanufacturing/beamlattice/2017/02" xmlns:s="http://schemas.microsoft.com/3dmanufacturing/slice/2015/07" xmlns:sc="http://schemas.microsoft.com/3dmanufacturing/securecontent/2019/04" xmlns:customXMLNS0="extensions">
+	<resources>
+		<m:colorgroup id="1">
+			<m:color color="#9DCFEDFF"/>
+		</m:colorgroup>
+		<object id="2" name="Part 1" type="model" p:UUID="7d8b9be6-2d1f-4e5f-8a54-e49531d637e2" pid="1" pindex="0">
+			<mesh>
+				<vertices>
+					<vertex x="-0.01676643" y="-0.02500000" z="0.00157243" />
+					<vertex x="-0.01676643" y="0" z="0.00157243" />
+					<vertex x="-0.01676643" y="0" z="0" />
+					<vertex x="-0.01676643" y="-0.02500000" z="0" />
+					<vertex x="0.01619647" y="0" z="0" />
+					<vertex x="0.01619647" y="-0.02500000" z="0" />
+					<vertex x="0.01619647" y="0" z="0.00157243" />
+					<vertex x="0.01619647" y="-0.02500000" z="0.00157243" />
+					<vertex x="-0.01549385" y="0" z="0.00235128" />
+					<vertex x="-0.01400651" y="-0.02500000" z="0.00307572" />
+					<vertex x="-0.01400651" y="0" z="0.00307572" />
+					<vertex x="-0.01215915" y="-0.02500000" z="0.00376821" />
+					<vertex x="-0.01215915" y="0" z="0.00376821" />
+					<vertex x="-0.01002917" y="-0.02500000" z="0.00433240" />
+					<vertex x="-0.01002917" y="0" z="0.00433240" />
+					<vertex x="-0.00775723" y="-0.02500000" z="0.00468471" />
+					<vertex x="-0.00775723" y="0" z="0.00468471" />
+					<vertex x="-0.00577553" y="-0.02500000" z="0.00478553" />
+					<vertex x="-0.00577553" y="0" z="0.00478553" />
+					<vertex x="-0.00363971" y="-0.02500000" z="0.00468425" />
+					<vertex x="-0.00363971" y="0" z="0.00468425" />
+					<vertex x="0.00007171" y="-0.02500000" z="0.00414773" />
+					<vertex x="0.00007171" y="0" z="0.00414773" />
+					<vertex x="0.00828678" y="-0.02500000" z="0.00252858" />
+					<vertex x="0.00828678" y="0" z="0.00252858" />
+					<vertex x="0.01404557" y="-0.02500000" z="0.00173964" />
+					<vertex x="0.01404557" y="0" z="0.00173964" />
+					<vertex x="-0.01549385" y="-0.02500000" z="0.00235128" />
+				</vertices>
+				<triangles>
+					<triangle v1="0" v2="1" v3="2" />
+					<triangle v1="2" v2="3" v3="0" />
+					<triangle v1="3" v2="2" v3="4" />
+					<triangle v1="4" v2="5" v3="3" />
+					<triangle v1="5" v2="4" v3="6" />
+					<triangle v1="6" v2="7" v3="5" />
+					<triangle v1="8" v2="1" v3="0" />
+					<triangle v1="9" v2="10" v3="8" />
+					<triangle v1="11" v2="12" v3="10" />
+					<triangle v1="13" v2="14" v3="12" />
+					<triangle v1="15" v2="16" v3="14" />
+					<triangle v1="17" v2="18" v3="16" />
+					<triangle v1="19" v2="20" v3="18" />
+					<triangle v1="21" v2="22" v3="20" />
+					<triangle v1="23" v2="24" v3="22" />
+					<triangle v1="25" v2="26" v3="24" />
+					<triangle v1="6" v2="26" v3="25" />
+					<triangle v1="25" v2="7" v3="6" />
+					<triangle v1="24" v2="23" v3="25" />
+					<triangle v1="22" v2="21" v3="23" />
+					<triangle v1="20" v2="19" v3="21" />
+					<triangle v1="18" v2="17" v3="19" />
+					<triangle v1="16" v2="15" v3="17" />
+					<triangle v1="14" v2="13" v3="15" />
+					<triangle v1="12" v2="11" v3="13" />
+					<triangle v1="10" v2="9" v3="11" />
+					<triangle v1="8" v2="27" v3="9" />
+					<triangle v1="0" v2="27" v3="8" />
+					<triangle v1="3" v2="15" v3="13" />
+					<triangle v1="3" v2="17" v3="15" />
+					<triangle v1="13" v2="11" v3="3" />
+					<triangle v1="3" v2="19" v3="17" />
+					<triangle v1="3" v2="9" v3="27" />
+					<triangle v1="3" v2="21" v3="19" />
+					<triangle v1="11" v2="9" v3="3" />
+					<triangle v1="3" v2="23" v3="21" />
+					<triangle v1="5" v2="25" v3="23" />
+					<triangle v1="23" v2="3" v3="5" />
+					<triangle v1="5" v2="7" v3="25" />
+					<triangle v1="27" v2="0" v3="3" />
+					<triangle v1="2" v2="12" v3="14" />
+					<triangle v1="14" v2="16" v3="2" />
+					<triangle v1="2" v2="10" v3="12" />
+					<triangle v1="16" v2="18" v3="2" />
+					<triangle v1="18" v2="20" v3="2" />
+					<triangle v1="2" v2="1" v3="8" />
+					<triangle v1="8" v2="10" v3="2" />
+					<triangle v1="4" v2="2" v3="24" />
+					<triangle v1="20" v2="22" v3="2" />
+					<triangle v1="22" v2="24" v3="2" />
+					<triangle v1="24" v2="26" v3="4" />
+					<triangle v1="26" v2="6" v3="4" />
+				</triangles>
+			</mesh>
+		</object>
+	</resources>
+	<build p:UUID="c6363baa-6b47-4b7f-8de5-632c680c5834">
+		<item objectid="2" p:UUID="fb653604-2943-4c03-997c-35598bde7450"/>
+	</build>
+</model>
